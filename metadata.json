@@ -1,0 +1,6 @@
+{
+  "name": "RelayDeck",
+  "description": "Live PC screen viewer and phone remote control for mouse and keyboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
